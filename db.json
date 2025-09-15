@@ -1,0 +1,10 @@
+{
+  "users": [
+    {
+      "id": "cfe1",
+      "email": "Test",
+      "password": "Test"
+    }
+  ],
+  "todo": []
+}
